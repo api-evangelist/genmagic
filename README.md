@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GenMagic is a studio that provides a single subscription to access over 90 generative AI models for text, code, images, video, audio, music, and speech. Users can generate content with OpenAI‑compatible endpoints for chat, images, audio speech, and video, and the platform automatically routes prompts to the best model, including the latest releases.
+GenMagic offers a pay‑as‑you‑go platform granting access to over 90 generative AI models covering text, code, images, video, audio, music, and speech. The service provides OpenAI‑compatible endpoints for chat completions, image generation, audio speech synthesis, and video creation, automatically routing requests to the most suitable model, including the newest releases. It supports a wide range of use‑cases from content creation and marketing to software development assistance, enabling developers and creators to integrate advanced generative capabilities via a single API key and flexible billing.
 
-**Areas:** Company · AI · GenerativeAI · Media · Subscription · API
+**Areas:** Company · Artificial Intelligence · Generative AI · Media · Subscription
 
 ## GenMagic on APIs.io
 
 Everything profiled for GenMagic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/genmagic/](https://apis.io/providers/genmagic/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (10)
 
 - [GenMagic Agent API](https://apis.io/apis/genmagic/genmagic-agent-api/) — The Agent API from GenMagic — 1 operation(s) for agent.
 - [GenMagic Audio API](https://apis.io/apis/genmagic/genmagic-audio-api/) — The Audio API from GenMagic — 2 operation(s) for audio.
@@ -82,6 +82,7 @@ Everything profiled for GenMagic is published on APIs.io rather than in this rep
 - [GenMagic Text API](https://apis.io/apis/genmagic/genmagic-text-api/) — The Text API from GenMagic — 1 operation(s) for text.
 - [GenMagic Usage API](https://apis.io/apis/genmagic/genmagic-usage-api/) — The Usage API from GenMagic — 1 operation(s) for usage.
 - [GenMagic Videos API](https://apis.io/apis/genmagic/genmagic-videos-api/) — The Videos API from GenMagic — 3 operation(s) for videos.
+- [GenMagic Billing API](https://apis.io/apis/genmagic/genmagic-billing-api/) — The Billing API from GenMagic — 1 operation(s) for billing.
 - [GenMagic Chat Completions API](https://apis.io/apis/genmagic/genmagic-chat-completions-api/) — The Chat Completions API from GenMagic — 1 operation(s) for chat completions.
 
 ### Published properties
@@ -92,7 +93,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Genmagic Agentic Access](https://apis.io/agentic-access/genmagic/genmagic-agentic-access/)
+- [GenMagic Agentic Access](https://apis.io/agentic-access/genmagic/genmagic-agentic-access/)
 
 #### Governance rules (1)
 
@@ -104,14 +105,14 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Genmagic Authentication](https://apis.io/security/genmagic/genmagic-authentication/)
-- [Genmagic Domain Security](https://apis.io/security/genmagic/genmagic-domain-security/)
+- [GenMagic Authentication](https://apis.io/security/genmagic/genmagic-authentication/)
+- [GenMagic Domain Security](https://apis.io/security/genmagic/genmagic-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Genmagic Plans Pricing](https://apis.io/plans/genmagic/genmagic-plans-pricing/)
+- [GenMagic Plans Pricing](https://apis.io/plans/genmagic/genmagic-plans-pricing/)
 
 ## Where to find this API
 
@@ -120,38 +121,39 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://genmagic.co)
 - [Documentation](https://genmagic.co/developers)
 - [Pricing](https://genmagic.co/pricing)
+- [Support](https://genmagic.co/support)
 - [Blog](https://genmagic.co/blog)
 - [Terms of service](https://genmagic.co/legal/terms)
 - [Privacy policy](https://genmagic.co/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 49.3** — developing · rubric 0.27.0 · scored 2026-11-08
+**Kin Score 46.1** — developing · rubric 0.27.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 46.3 |
-| Contract governance | 65.5 |
+| Discoverability | 71.7 |
+| Contract quality | 49.3 |
+| Contract governance | 31.8 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 37.4 |
-| Access clarity | 73.2 |
+| Developer ergonomics | 37.5 |
+| Access clarity | 76.3 |
 
-**Agent readiness 56.3** — agent-ready (gated down from agent-native)
+**Agent readiness 52.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | conformant |
@@ -164,7 +166,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/genmagic/](https://apis.io/providers/genmagic/).
 
