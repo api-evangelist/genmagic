@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GenMagic is a pay‑as‑you‑go AI studio and API platform that offers access to over 90 generative AI models spanning text, code, images, video, audio, music, and speech. Developers can integrate OpenAI‑compatible endpoints for chat completions, image generation, audio speech synthesis, and video creation, allowing the service to automatically route prompts to the most suitable model, including the latest releases such as Veo 3.1, Kling 3.0, Seedance, Wan, Nano Banana, GPT Image, and FLUX. With a single API key and a balance‑based billing model, users pay only for the results they generate, with top‑ups starting at $5 that never expire and a 14‑day refund window. The platform also provides tools for managing usage, monitoring costs, and accessing detailed model documentation, making it a comprehensive solution for developers building generative AI applications.
+GenMagic offers a pay‑as‑you‑go platform granting access to over 90 generative AI models covering text, code, images, video, audio, music, and speech. The service provides OpenAI‑compatible endpoints for chat completions, image generation, audio speech synthesis, and video creation, automatically routing requests to the most suitable model, including the newest releases. It supports a wide range of use‑cases from content creation and marketing to software development assistance, enabling developers and creators to integrate advanced generative capabilities via a single API key and flexible billing.
 
 **Areas:** Company · Artificial Intelligence · Generative AI · Media · Subscription
 
@@ -74,15 +74,15 @@ Everything profiled for GenMagic is published on APIs.io rather than in this rep
 
 ### APIs (10)
 
+- [GenMagic Benchmarks API](https://apis.io/apis/genmagic/genmagic-benchmarks-api/) — The Benchmarks API from GenMagic — 2 operation(s) for benchmarks.
+- [GenMagic Images API](https://apis.io/apis/genmagic/genmagic-images-api/) — The Images API from GenMagic — 2 operation(s) for images.
+- [GenMagic Models API](https://apis.io/apis/genmagic/genmagic-models-api/) — The Models API from GenMagic — 3 operation(s) for models.
+- [GenMagic Text API](https://apis.io/apis/genmagic/genmagic-text-api/) — The Text API from GenMagic — 1 operation(s) for text.
 - [GenMagic Usage API](https://apis.io/apis/genmagic/genmagic-usage-api/) — The Usage API from GenMagic — 1 operation(s) for usage.
 - [GenMagic Videos API](https://apis.io/apis/genmagic/genmagic-videos-api/) — The Videos API from GenMagic — 3 operation(s) for videos.
+- [GenMagic Billing API](https://apis.io/apis/genmagic/genmagic-billing-api/) — The Billing API from GenMagic — 1 operation(s) for billing.
 - [GenMagic Agent API](https://apis.io/apis/genmagic/genmagic-agent-api/) — The Agent API from GenMagic, for agent.
 - [GenMagic Audio API](https://apis.io/apis/genmagic/genmagic-audio-api/) — The Audio API from GenMagic, for audio.
-- [GenMagic Benchmarks API](https://apis.io/apis/genmagic/genmagic-benchmarks-api/) — The Benchmarks API from GenMagic, for benchmarks.
-- [GenMagic Billing API](https://apis.io/apis/genmagic/genmagic-billing-api/) — The Billing API from GenMagic, for billing.
-- [GenMagic Images API](https://apis.io/apis/genmagic/genmagic-images-api/) — The Images API from GenMagic, for images.
-- [GenMagic Models API](https://apis.io/apis/genmagic/genmagic-models-api/) — The Models API from GenMagic, for models.
-- [GenMagic Text API](https://apis.io/apis/genmagic/genmagic-text-api/) — The Text API from GenMagic, for text.
 - [GenMagic Chat Completions API](https://apis.io/apis/genmagic/genmagic-chat-completions-api/) — The Chat Completions API from GenMagic, for chat completions.
 
 ### Published properties
@@ -128,25 +128,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.0** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 41.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 55.3 |
-| Contract governance | 31.8 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 37.5 |
+| Developer ergonomics | 32.7 |
 | Access clarity | 61.7 |
 
-**Agent readiness 49.0** — agent-ready (gated down from agent-native)
+**Agent readiness 46.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
